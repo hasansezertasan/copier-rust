@@ -4,7 +4,7 @@
 python = "{{ get_env(name='PYTHON_VERSION', default=read_file(path=config_root ~ '/.python-version') | trim) }}"
 uv = "0.13.16"
 # cobo generates the sealed boilerplate blocks (.gitignore, .gitattributes, .editorconfig).
-"pipx:cobo" = "0.6.0"
+"pipx:cobo" = "0.6.1"
 # keep-the-why-dashboard exports the Keep the Why dashboard published to GitHub Pages.
 "pipx:keep-the-why-dashboard" = "0.11.45"
 
